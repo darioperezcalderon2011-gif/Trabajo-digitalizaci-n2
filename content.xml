@@ -1,0 +1,495 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>zen</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260510014031X84XZ2</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260510014031QJDJF9</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Trabajo tecnología ciudad</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>zen</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1796636811896</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>c380f0ac-acdc-4730-950d-29a8c1755464</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Título</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Título</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>New page</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Título</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>c380f0ac-acdc-4730-950d-29a8c1755464</odePageId>
+      <odeBlockId>block-mwxhohut-tnubh9zah</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>c380f0ac-acdc-4730-950d-29a8c1755464</odePageId>
+          <odeBlockId>block-mwxhohut-tnubh9zah</odeBlockId>
+          <odeIdeviceId>idevice-1795693725027-1qdqbuapy</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1><em>Bucarest, la París del este</em></h1>
+<p><img src="https://i.pinimg.com/1200x/a2/d9/56/a2d9567048c861d249ae7932b26f1182.jpg" width="375" height="469" alt="" style="vertical-align: top;" />              <img src="https://i.pinimg.com/736x/99/d7/00/99d70046f79930fd21bc3a85a1bdad1c.jpg" width="428" height="350" alt="" style="vertical-align: top;" />                  <img src="https://i.pinimg.com/1200x/9a/2b/b9/9a2bb9a02319a207a4c7bc5d0be41abc.jpg" width="350" height="467" alt="" style="vertical-align: top;" /><br /></p>
+<p><br /></p>
+<h3 style="text-align: center;">Patrimonio balcánico                                           Historia mixta de oriente y occidente                                          Encanto desapercibido</h3>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795693725027-1qdqbuapy","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1><em>Bucarest, la París del este</em></h1>\n<p><img src=\"https://i.pinimg.com/1200x/a2/d9/56/a2d9567048c861d249ae7932b26f1182.jpg\" width=\"375\" height=\"469\" alt=\"\" style=\"vertical-align: top;\" />              <img src=\"https://i.pinimg.com/736x/99/d7/00/99d70046f79930fd21bc3a85a1bdad1c.jpg\" width=\"428\" height=\"350\" alt=\"\" style=\"vertical-align: top;\" />                  <img src=\"https://i.pinimg.com/1200x/9a/2b/b9/9a2bb9a02319a207a4c7bc5d0be41abc.jpg\" width=\"350\" height=\"467\" alt=\"\" style=\"vertical-align: top;\" /><br /></p>\n<p><br /></p>\n<h3 style=\"text-align: center;\">Patrimonio balcánico                                           Historia mixta de oriente y occidente                                          Encanto desapercibido</h3>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx7hxtss-0mqj396bl</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Hotelería</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Hotelería</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Hotelería</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx7hxtss-0mqj396bl</odePageId>
+      <odeBlockId>block-mx7hxvr9-sro7knyc5</odeBlockId>
+      <blockName>Hotelería</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx7hxtss-0mqj396bl</odePageId>
+          <odeBlockId>block-mx7hxvr9-sro7knyc5</odeBlockId>
+          <odeIdeviceId>idevice-1796298824708-ggvvkdaxv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1>Hotelería en Bucarest</h1>
+<p>Opciones para todos los presupuestos e intereses por ver en la capital.</p>
+<p style="text-align: center;"><img src="https://z.cdrst.com/foto/hotel-sf/bcf3/granderesp/jw-marriott-bucharest-grand-hotel-exterior-15fb92a5.jpg" width="249" height="166" alt="" /> Hotel JW Chariot Bucharest, con servicios de lujo, la noche a 140€ vale la pena, dicen. Ubicado en: Calea 13 Septembrie 90, 050726 București</p>
+<p><img src="https://content.skyscnr.com/available/1879275822/1879275822_1024x576.jpg" width="287" height="165" alt="" /> Sheraton Bucharest Hotel. Su espectacular fachada proporciona lujo a este más bien económico hotel, a 32€ la noche. Ubicado en: Calea Dorobanți 5-7, 010551 București</p>
+<p><img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/604752874.jpg?k=e6632a600348299b370e23b5c9a2b4fe43c9810b63482b6564b312f2a9890ff3&amp;o=" width="166" height="249" alt="" /> El archiconocido Grand Hotel Bucharest tiene ofertas a ofrecer para todos los presupuestos. Ubicado en: Bulevardul Nicolae Bălcescu 4, 010051 București</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796298824708-ggvvkdaxv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1>Hotelería en Bucarest</h1>\n<p>Opciones para todos los presupuestos e intereses por ver en la capital.</p>\n<p style=\"text-align: center;\"><img src=\"https://z.cdrst.com/foto/hotel-sf/bcf3/granderesp/jw-marriott-bucharest-grand-hotel-exterior-15fb92a5.jpg\" width=\"249\" height=\"166\" alt=\"\" /> Hotel JW Chariot Bucharest, con servicios de lujo, la noche a 140€ vale la pena, dicen. Ubicado en: Calea 13 Septembrie 90, 050726 București</p>\n<p><img src=\"https://content.skyscnr.com/available/1879275822/1879275822_1024x576.jpg\" width=\"287\" height=\"165\" alt=\"\" /> Sheraton Bucharest Hotel. Su espectacular fachada proporciona lujo a este más bien económico hotel, a 32€ la noche. Ubicado en: Calea Dorobanți 5-7, 010551 București</p>\n<p><img src=\"https://cf.bstatic.com/xdata/images/hotel/max1024x768/604752874.jpg?k=e6632a600348299b370e23b5c9a2b4fe43c9810b63482b6564b312f2a9890ff3&amp;o=\" width=\"166\" height=\"249\" alt=\"\" /> El archiconocido Grand Hotel Bucharest tiene ofertas a ofrecer para todos los presupuestos. Ubicado en: Bulevardul Nicolae Bălcescu 4, 010051 București</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx7icpzd-o48qshsj0</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Restaurantes</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Restaurantes</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Restaurantes</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx7icpzd-o48qshsj0</odePageId>
+      <odeBlockId>block-mx7icrp7-doxzth4b2</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx7icpzd-o48qshsj0</odePageId>
+          <odeBlockId>block-mx7icrp7-doxzth4b2</odeBlockId>
+          <odeIdeviceId>idevice-1796299519290-mg0rgbasl</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1><em><strong>Restaurantes</strong></em></h1>
+<h4><em><strong>Cara cu' Bere:</strong></em></h4>
+<p>Ubicado en el número 5 de la calle Strada Stavropoleos, sirve comida típica rumana en un  ambiente de lujo. Muy recomendado. </p>
+<p><img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/28/60/80/9b/details.jpg?w=400&amp;h=400&amp;s=1" width="195" height="195" alt="" /> <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/31/ee/df/00/caption.jpg?w=400&amp;h=400&amp;s=1" width="171" height="171" alt="" class="position-center" /></p>
+<h4><em><strong>Sale</strong> Dolce:</em></h4>
+<p>Centrado en comida mediterránea e italiana. Un mix de culturas y sabores que no decepciona.</p>
+<p><img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/eb/f2/54/capti_r.jpg?w=400&amp;h=400&amp;s=1" width="170" height="170" alt="" /> <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/8e/e0/8b/caption.jpg?w=400&amp;h=400&amp;s=1" width="163" height="163" alt="" /> </p>
+<h4><em><strong>Vatra:</strong></em></h4>
+<p>Servidor de comida balcánica y más barato de lo que uno pensaría pese a estar ubicado en el centro.</p>
+<p><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo7XQFwf_Zhr8ibhDPPkYHL-nX9FzzeqGsME8VoIFckA&amp;s=10" width="188" height="175" alt="" /> <img src="https://vatra.ro/images/vatra-home2.jpg" width="254" height="169" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796299519290-mg0rgbasl","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1><em><strong>Restaurantes</strong></em></h1>\n<h4><em><strong>Cara cu' Bere:</strong></em></h4>\n<p>Ubicado en el número 5 de la calle Strada Stavropoleos, sirve comida típica rumana en un  ambiente de lujo. Muy recomendado. </p>\n<p><img src=\"https://dynamic-media-cdn.tripadvisor.com/media/photo-o/28/60/80/9b/details.jpg?w=400&amp;h=400&amp;s=1\" width=\"195\" height=\"195\" alt=\"\" /> <img src=\"https://dynamic-media-cdn.tripadvisor.com/media/photo-o/31/ee/df/00/caption.jpg?w=400&amp;h=400&amp;s=1\" width=\"171\" height=\"171\" alt=\"\" class=\"position-center\" /></p>\n<h4><em><strong>Sale</strong> Dolce:</em></h4>\n<p>Centrado en comida mediterránea e italiana. Un mix de culturas y sabores que no decepciona.</p>\n<p><img src=\"https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/eb/f2/54/capti_r.jpg?w=400&amp;h=400&amp;s=1\" width=\"170\" height=\"170\" alt=\"\" /> <img src=\"https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/8e/e0/8b/caption.jpg?w=400&amp;h=400&amp;s=1\" width=\"163\" height=\"163\" alt=\"\" /> </p>\n<h4><em><strong>Vatra:</strong></em></h4>\n<p>Servidor de comida balcánica y más barato de lo que uno pensaría pese a estar ubicado en el centro.</p>\n<p><img src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo7XQFwf_Zhr8ibhDPPkYHL-nX9FzzeqGsME8VoIFckA&amp;s=10\" width=\"188\" height=\"175\" alt=\"\" /> <img src=\"https://vatra.ro/images/vatra-home2.jpg\" width=\"254\" height=\"169\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxd2fbzi-3xrv8jqjl</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Qué ver</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Qué ver</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Qué ver</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxd2fbzi-3xrv8jqjl</odePageId>
+      <odeBlockId>block-mxd2fedg-6sawh24f4</odeBlockId>
+      <blockName>Lugares imperdibles en un viaje</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxd2fbzi-3xrv8jqjl</odePageId>
+          <odeBlockId>block-mxd2fedg-6sawh24f4</odeBlockId>
+          <odeIdeviceId>idevice-1796635565186-cx3cnoz0s</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><em>Palacio del Parlamento </em></h3>
+<p>Es el edificio civil más grande del mundo, con unos apabullantes 340000 metros cuadrados de superficie. No todo el interior es accesible, claro, pero la parte que sí cuenta con obras de arte pictóricas y escultóricas. Pero ya el simple hecho de ver el edificio vale la pena.</p>
+<p><img src="https://www.civitatis.com/blog/wp-content/uploads/2025/03/palacio-parlamento-1280x853.jpg" width="1280" height="853" alt="" /> </p>
+<h3><em>Castillos de las afueras</em></h3>
+<p>A las afueras de Bucarest hay numerosos castillos de variadas corrientes arquitectónicas. Algunos de los más destacables son el Castillo de Bran y el de Peles. Parecen sacados de una película del Conde Drácula.</p>
+<p><img src="https://www.civitatis.com/blog/wp-content/uploads/2019/04/castillo-bran.jpg" width="675" height="450" alt="" /> <img src="https://www.civitatis.com/blog/wp-content/uploads/2019/04/castillo-peles-rumania.jpg" width="678" height="452" alt="" /></p>
+<h3><em>Museo de Historia Nacional de Rumanía</em></h3>
+<p>Hay visitas guiadas en varios idiomas y a bajos precios.</p>
+<p><img src="https://www.civitatis.com/blog/wp-content/uploads/2024/12/shutterstock_220178233-1280x983.jpg" width="484" height="372" alt="" /></p>
+<h3><em>Templos</em><br /></h3>
+<p>Hay varios templos muy llamativos como la Basílica Catedral Nacional y el Templo Coral. La historia de Rumanía ha provocado que convivan pueblos ortodoxos y judíos.</p>
+<p><img src="https://www.civitatis.com/blog/wp-content/uploads/2019/04/templo-coral.jpg" width="488" height="325" alt="" /> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQGilyxADVCR5yuAkoLQQXATbkC1XArJUAP_5lec9fxA&amp;s=10" width="213" height="320" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796635565186-cx3cnoz0s","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><em>Palacio del Parlamento </em></h3>\n<p>Es el edificio civil más grande del mundo, con unos apabullantes 340000 metros cuadrados de superficie. No todo el interior es accesible, claro, pero la parte que sí cuenta con obras de arte pictóricas y escultóricas. Pero ya el simple hecho de ver el edificio vale la pena.</p>\n<p><img src=\"https://www.civitatis.com/blog/wp-content/uploads/2025/03/palacio-parlamento-1280x853.jpg\" width=\"1280\" height=\"853\" alt=\"\" /> </p>\n<h3><em>Castillos de las afueras</em></h3>\n<p>A las afueras de Bucarest hay numerosos castillos de variadas corrientes arquitectónicas. Algunos de los más destacables son el Castillo de Bran y el de Peles. Parecen sacados de una película del Conde Drácula.</p>\n<p><img src=\"https://www.civitatis.com/blog/wp-content/uploads/2019/04/castillo-bran.jpg\" width=\"675\" height=\"450\" alt=\"\" /> <img src=\"https://www.civitatis.com/blog/wp-content/uploads/2019/04/castillo-peles-rumania.jpg\" width=\"678\" height=\"452\" alt=\"\" /></p>\n<h3><em>Museo de Historia Nacional de Rumanía</em></h3>\n<p>Hay visitas guiadas en varios idiomas y a bajos precios.</p>\n<p><img src=\"https://www.civitatis.com/blog/wp-content/uploads/2024/12/shutterstock_220178233-1280x983.jpg\" width=\"484\" height=\"372\" alt=\"\" /></p>\n<h3><em>Templos</em><br /></h3>\n<p>Hay varios templos muy llamativos como la Basílica Catedral Nacional y el Templo Coral. La historia de Rumanía ha provocado que convivan pueblos ortodoxos y judíos.</p>\n<p><img src=\"https://www.civitatis.com/blog/wp-content/uploads/2019/04/templo-coral.jpg\" width=\"488\" height=\"325\" alt=\"\" /> <img src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQGilyxADVCR5yuAkoLQQXATbkC1XArJUAP_5lec9fxA&amp;s=10\" width=\"213\" height=\"320\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
